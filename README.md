@@ -1,6 +1,12 @@
 # COSTRUZIONE CASE
 # RICEVITORE GNSS UNICORE UM982
-Febbraio 2025
+<b>Aggiornamenti Dicembre 2026</b>
+
+Un case in alluminio leggermente più grande 80 x 80 x 50 mm con una nuova batteria da 4000mAh per il resto è rimasto tutto uguale.
+
+Nel frattempo è disponibile un nuovo prodotto UNICORE UM981S dotato di IMU integrata. Maggiori dettagli sono reperibili in: <a href="https://en.unicore.com/products/um981S/" target="_blank">https://en.unicore.com/products/um981S/</a> 
+
+<b>Febbraio 2025</b>
 
 Un “lavoretto” abbastanza lungo iniziato ad aprile 2024, varie prove, varie soluzioni alla fine questo è il risultato in un case in alluminio 80 x 80 x 40 mm:
 
